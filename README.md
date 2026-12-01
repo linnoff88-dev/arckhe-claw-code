@@ -1,4 +1,4 @@
-[![arckhe-claw-code — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-claw-code/)
+[![arckhe-claw-code — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-claw-code/guia/index.html)
 
 # Rewriting Project Claw Code
 
