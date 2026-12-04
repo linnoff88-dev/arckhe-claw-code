@@ -6,7 +6,7 @@
 
 <div align="center">
   <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
-  <p><strong>ARCKHÉ AI</strong></p>
+  <p><strong>Arckhé</strong></p>
 </div>
 
 
@@ -191,5 +191,5 @@ This repository became **the fastest GitHub repo in history to surpass 30K stars
 
 <div align="center">
   <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
-  <p><strong>ARCKHÉ AI</strong></p>
+  <p><strong>Arckhé</strong></p>
 </div>
